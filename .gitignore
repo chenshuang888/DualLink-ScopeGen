@@ -1,0 +1,34 @@
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+*.temp
+
+# ---- Keil uVision (MDK-ARM / C51) user-specific files ----
+*.uvopt
+*.uvoptx
+*.uvgui.*
+*.uvguix.*
+
+# ---- Keil build outputs ----
+**/Objects/
+**/Listings/
+**/*.bak
+**/*.dep
+**/*.d
+**/*.o
+**/*.obj
+**/*.crf
+**/*.htm
+**/*.lnp
+**/*.map
+**/*.lst
+**/*.axf
+**/*.elf
+
+# ---- RTE (if generated) ----
+**/RTE/
+
